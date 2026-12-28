@@ -1,4 +1,5 @@
 import ApplicationForm from "@/components/ApplicationForm";
+import Photo from "@/components/Photo";
 import { positions } from "@/lib/site";
 
 export const metadata = {
@@ -10,15 +11,19 @@ export default function CareersPage() {
   const roles = [...positions].sort((a, b) => Number(!!b.hiring) - Number(!!a.hiring));
   return (
     <>
-      <div className="page-head">
-        <div className="wrap">
+      <section className="page-hero">
+        <div className="page-hero-media">
+          <Photo src="/careers.jpg" alt="" fill priority sizes="100vw" />
+        </div>
+        <div className="hero-shade" aria-hidden="true" />
+        <div className="wrap page-hero-copy">
           <h1>Build with us</h1>
-          <p className="lede">
+          <p className="hero-lede">
             We&rsquo;re a growing millwork shop in Morgantown, PA. Steady work, a skilled crew, and a Monday to Friday
             schedule from 7 to 4.
           </p>
         </div>
-      </div>
+      </section>
 
       <section className="section">
         <div className="wrap">
