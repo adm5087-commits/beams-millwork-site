@@ -18,7 +18,7 @@ export default function Home() {
     url: site.url,
     telephone: site.phone,
     address: { "@type": "PostalAddress", streetAddress: a.street, addressLocality: a.city, addressRegion: a.state, postalCode: a.zip, addressCountry: "US" },
-    openingHours: "Mo-Fr 07:00-16:00",
+    openingHours: "Mo-Fr 07:00-15:30",
     sameAs: [site.facebook],
   };
 

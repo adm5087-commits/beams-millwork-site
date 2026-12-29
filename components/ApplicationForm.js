@@ -224,7 +224,7 @@ export default function ApplicationForm({ positions }) {
           <YesNo label="Will you now or in the future require visa sponsorship to work in the U.S.?" name="sponsorship" required />
           <YesNo label="Do you have a valid driver&rsquo;s license?" name="license" required hint="Required for some positions, such as installation." />
           <YesNo label="Do you have reliable transportation to Morgantown, PA?" name="transportation" required />
-          <YesNo label="Can you work our regular schedule, Monday to Friday, 7:00 am to 4:00 pm?" name="schedule" required />
+          <YesNo label="Can you work our regular schedule, Monday to Friday, 7:00 am to 3:30 pm?" name="schedule" required />
           <YesNo
             label="Can you perform the essential functions of this position, with or without reasonable accommodation?"
             name="essential"

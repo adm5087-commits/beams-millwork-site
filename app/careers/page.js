@@ -1,6 +1,6 @@
 import ApplicationForm from "@/components/ApplicationForm";
 import Photo from "@/components/Photo";
-import { positions } from "@/lib/site";
+import { paylocityUrl, positions } from "@/lib/site";
 
 export const metadata = {
   title: "Careers",
@@ -20,7 +20,7 @@ export default function CareersPage() {
           <h1>Build with us</h1>
           <p className="hero-lede">
             We&rsquo;re a growing millwork shop in Morgantown, PA. Steady work, a skilled crew, and a Monday to Friday
-            schedule from 7 to 4.
+            schedule from 7 to 3:30.
           </p>
         </div>
       </section>
@@ -31,6 +31,11 @@ export default function CareersPage() {
             <h2>Positions</h2>
           </div>
           <p className="lede">We accept applications for every role year-round. Roles marked hiring now are being actively filled.</p>
+          {paylocityUrl && (
+            <p>
+              <a className="btn" href={paylocityUrl} target="_blank" rel="noopener noreferrer"><span>View current openings</span></a>
+            </p>
+          )}
           <ul className="positions">
             {roles.map((p) => (
               <li key={p.title}>
